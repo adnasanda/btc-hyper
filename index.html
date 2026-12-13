@@ -1,0 +1,1080 @@
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<div>
+<style>
+
+
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+
+    @font-face {
+        font-family: 'Librestile';
+        src: url('https://db.onlinewebfonts.com/t/aaaeace54b86cdf26642a25e504789b3.woff2') format('woff2');
+        font-weight: 700;
+        font-style: normal;
+        font-display: swap;
+    }
+
+    @font-face {
+        font-family: 'Librestile';
+        src: url('https://db.onlinewebfonts.com/t/8b931eea48ab28d504484736ddad8da6.woff2') format('woff2');
+        font-weight: 700;
+        font-style: italic;
+        font-display: swap;
+    }
+
+
+
+        @keyframes loadingAnim {
+
+            0%,
+            99% {
+                opacity: 0;
+            }
+
+            100% {
+                opacity: 1;
+            }
+        }
+
+
+        .banner:not([style="all: revert"]) {
+            animation-name: loadingAnim;
+            animation-duration: 0s;
+            animation-iteration-count: 1;
+            animation-fill-mode: forwards;
+            display: flex;
+            position: relative;
+            align-items: center;
+            justify-content: space-evenly;
+            height: 72px;
+            width: 100%;
+            box-sizing: border-box;
+            overflow: hidden;
+            z-index: 1;
+            background: #fff;
+        }
+
+
+        .content-wrapper:not([style="all: revert"]) {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            width: 100%;
+            margin: 0 auto;
+            height: 72px;
+            padding: 0 10px;
+        }
+
+
+
+
+        .bkg:not([style="all: revert"]) {
+            background: url(assets/b1.svg);
+            position: absolute;
+            background-size: cover;
+            background-position: center;
+            width: 100%;
+            height: 100%;
+            z-index: -3;
+        }
+
+        .bkg2:not([style="all: revert"]) {
+            display: none;
+        }
+
+
+
+        .bkg-sun:not([style="all: revert"]) {
+            background: url(assets/b2.svg);
+            background-size: cover;
+            position: absolute;
+            height: 72px;
+            width: 100%;
+            z-index: 0;
+            opacity: 0.8;
+            z-index: -1;
+            background-position: center center;
+            mask-image: linear-gradient(to right, transparent 0%, black 20%, black 80%, transparent 100%);
+        }
+
+
+
+
+        .left-img-pack:not([style="all: revert"]) {
+            position: relative;
+            display: flex;
+            width: 100%;
+            height: 72px;
+            max-width: 100px;
+        }
+
+
+        .img1:not([style="all: revert"]) {
+            position: absolute;
+            width: auto;
+            height: 130px;
+            margin-top: -18px;
+            left: -13px;
+            rotate: -5deg;
+            right: 0;
+            z-index: 1;
+        }
+
+
+        .img2:not([style="all: revert"]) {
+            width: auto;
+            height: 100px;
+            margin: 5px 0px 0px -40px;
+        }
+
+
+        .logo_desk:not([style="all: revert"]) {
+            height: 40px;
+            z-index: 3;
+            margin: 5px;
+            animation: logoAnim 1s ease-in-out forwards;
+        }
+
+
+        .logo_mob:not([style="all: revert"]) {
+            display: none;
+        }
+
+
+
+        @keyframes logoAnim {
+            0% {
+                transform: scale(0);
+            }
+
+            100% {
+                transform: scale(1);
+            }
+        }
+
+
+        .text-content:not([style="all: revert"]) {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 100px;
+            margin: 2rem 1rem;
+            min-height: 0;
+            height: auto;
+            width: 100%;
+        }
+
+        .text-content-wrapper:not([style="all: revert"]) {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+        }
+
+
+        .text-line:not([style="all: revert"]) {
+            display: flex;
+            align-items: center;
+            text-align:center;
+            text-transform: uppercase;
+            opacity: 0;
+            position: absolute;
+            line-height: 1;
+            will-change: transform, opacity;
+            justify-content: center;
+        }
+
+
+
+        /* P1 */
+        .p1_line1:not([style="all: revert"]) {
+            display: inline-block;
+            animation: textInOut1 10s 1s ease forwards infinite, text-pulse 1s ease 0s 100000000000000000 normal forwards;
+            font-family: 'inter', sans-serif;
+            font-weight: 700;
+            letter-spacing: 0.6px;
+            color: #000;
+        }
+
+
+
+
+        @keyframes text-pulse {
+            0% {
+                transform: scale(0.95);
+            }
+
+            50% {
+                transform: scale(1.01);
+            }
+
+            100% {
+                transform: scale(0.95);
+            }
+        }
+
+        @keyframes textInOut1 {
+            0% {
+                opacity: 0;
+                transform: scale(0);
+            }
+            5% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            28% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            33% {
+                opacity: 0;
+                transform: scale(0);
+            }
+            100% {
+                opacity: 0;
+                transform: scale(0);
+            }
+        }
+
+
+
+        /* P2 */
+        .p2_line1:not([style="all: revert"]) {
+            display: inline-block;
+            animation: textInOut2 10s 1s ease forwards infinite, text-pulse 1s ease 0s 100000000000000000 normal forwards;
+            font-family: 'inter', sans-serif;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            color: #000;
+        }
+
+
+
+        @keyframes textInOut2 {
+            0%, 33% {
+                opacity: 0;
+                transform: scale(0);
+            }
+            38% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            61% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            66% {
+                opacity: 0;
+                transform: scale(0);
+            }
+            100% {
+                opacity: 0;
+                transform: scale(0);
+            }
+        }
+
+        /* P3 */
+        .p3_line1:not([style="all: revert"]) {
+            z-index: 1;
+            display: inline-block;
+            animation: textInOut3 10s 1s ease forwards infinite, text-pulse 1s ease 0s 100000000000000000 normal forwards;
+            font-family: 'inter', sans-serif;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            color: #000;
+        }
+
+        @keyframes textInOut3 {
+            0%, 66% {
+                opacity: 0;
+                transform: scale(0);
+            }
+            71% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            94% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            99% {
+                opacity: 0;
+                transform: scale(0);
+            }
+            100% {
+                opacity: 0;
+                transform: scale(0);
+            }
+        }
+
+
+        /* English */
+            @supports selector(:has(*)) {
+                [class*="clickout-native_table_box"]:has(.clickout-config[data-lang="en"])
+                :is(
+                    .p1_line1,
+                    .p2_line1,
+                    .p3_line1
+                ):not([style="all: revert"]) {
+                    font-size: clamp(0.9rem, 1.4vw, 1.5rem);
+                    font-family: 'Librestile', sans-serif;
+                }
+            }
+
+
+        .banner-button:not([style="all: revert"]) {
+            font-size: clamp(0.9rem, 1.2vw, 1.6rem);
+            font-family: 'inter', sans-serif;
+            font-weight: 700;
+            line-height: 1.1;
+            text-transform: uppercase;
+            text-align: center;
+            cursor: pointer;
+            transition: all .1s ease-in-out;
+            z-index: 999;
+            padding: 10px 20px;
+            border-radius: 10px;  /* bottom-left */
+            width: 100%;
+            max-width: fit-content;
+            animation: button_shake 5s linear infinite;
+            background: #ffa231;
+            color: #000;
+        }
+
+
+        .banner-button:hover:not([style="all: revert"]) {
+            background:url("https://cdn.filec.xyz/2026_banner_assets/luckyblock_aug26/button-flash.svg") center/cover no-repeat,
+            #fff;
+            color: #000;
+            animation: pulse-hover linear infinite normal forwards 2s;
+        }
+
+
+
+        @supports selector(:has(*)) {
+            [class*="clickout-native_table_box"]:has(.clickout-config[data-lang="en"]) .banner-button:not([style="all: revert"]) {
+                font-size: clamp(0.7rem, 1vw, 1.2rem);
+                font-family: 'Librestile', sans-serif;
+            }
+        }
+
+
+  
+
+
+        @keyframes button_shake {
+            0%,
+            100% {
+                transform: rotate(0deg);
+                transform-origin: 50% 100%;
+            }
+
+            5% {
+                transform: rotate(-2deg);
+            }
+
+            10% {
+                transform: rotate(2deg) scale(1.2);
+
+            }
+
+            15% {
+                transform: rotate(-2deg) scale(1.2);
+            }
+
+            20% {
+                transform: rotate(2deg) scale(1.2);
+            }
+
+            25% {
+                transform: rotate(0deg);
+                transform-origin: 50% 100%;
+            }
+
+        }
+
+
+
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgb(255, 218, 119);
+            }
+            70% {
+                box-shadow: 0 0 0 15px rgba(88, 120, 243, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 55px rgba(88, 120, 243, 0);
+            }
+        }
+
+
+        @keyframes pulse-hover {
+            0% {
+                box-shadow: 0 0 0 0 rgb(255, 255, 255);
+            }
+            70% {
+                box-shadow: 0 0 0 15px rgba(88, 120, 243, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 55px rgba(88, 120, 243, 0);
+            }
+        }
+
+
+
+
+
+        .banner-button:hover:not([style="all: revert"]) {
+            transform: scale(1.1);
+            animation: pulse-hover linear infinite normal forwards 2s;
+        }
+
+
+
+
+        
+
+        .ad_text_outer:not([style="all: revert"]) {
+            position: absolute;
+            left:2px;
+            top:2px;
+            z-index:10;
+        }
+
+        .ad_text:not([style="all: revert"]) {
+            color: #afacac;
+            font-size:12px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .sticky-close:not([style="all: revert"]) {
+            position: absolute;
+            right:2px;
+            top:2px;
+            z-index: 999;
+            background: rgba(128, 128, 128, 0);
+        }
+
+
+        .close-link:not([style="all: revert"]) {
+            background: url("data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDI2LjMuMSwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCAzMCAzMCIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAgMzAgMzA7IiB4bWw6c3BhY2U9InByZXNlcnZlIj4KPHN0eWxlIHR5cGU9InRleHQvY3NzIj4KCS5zdDB7ZmlsbDojRkZGRkZGO30KPC9zdHlsZT4KPHBhdGggY2xhc3M9InN0MCIgZD0iTTcsNEM2LjcsNCw2LjUsNC4xLDYuMyw0LjNsLTIsMmMtMC40LDAuNC0wLjQsMSwwLDEuNGw3LjMsNy4zbC03LjMsNy4zYy0wLjQsMC40LTAuNCwxLDAsMS40bDIsMgoJYzAuNCwwLjQsMSwwLjQsMS40LDBsNy4zLTcuM2w3LjMsNy4zYzAuNCwwLjQsMSwwLjQsMS40LDBsMi0yYzAuNC0wLjQsMC40LTEsMC0xLjRMMTguNCwxNWw3LjMtNy4zYzAuNC0wLjQsMC40LTEsMC0xLjRsLTItMgoJYy0wLjQtMC40LTEtMC40LTEuNCwwTDE1LDExLjZMNy43LDQuM0M3LjUsNC4xLDcuMyw0LDcsNHoiLz4KPC9zdmc+Cg==");
+            width: 16px;
+            height: 16px;
+            display: block;
+            cursor: pointer;
+            filter: invert(30%);
+        }
+
+
+        .invis_btn:not([style="all: revert"]) {
+            width: 100%;
+            height: 100%;
+            background: transparent;
+            position: absolute;
+            cursor: pointer;
+            z-index: 13;
+        }
+
+        .invis_btn:hover:not([style="all: revert"]) {
+            background: rgba(0, 170, 1, 0.02);
+        }
+
+
+
+
+
+
+    /* Font Sizes */
+
+    .p1_line1:not([style="all: revert"]) {
+        font-size: clamp(1.3rem, 1.8vw, 2rem);
+    }
+
+    .p2_line1:not([style="all: revert"]) {
+        font-size: clamp(1rem, 2vw, 1.6rem);
+    }
+
+    .p3_line1:not([style="all: revert"]) {
+        font-size: clamp(1.1rem, 2vw, 1.6rem);
+    }
+
+
+    /* Font Size Media Queries */
+
+
+    @media screen and (max-width: 768px) {
+
+        .p2_line1:not([style="all: revert"]){
+            font-size: clamp(0.9rem, 2vw, 1rem);
+        }
+
+        .p3_line1:not([style="all: revert"]) {
+            font-size: clamp(1.1rem, 2vw, 2rem);
+        }
+
+                /* English */
+            @supports selector(:has(*)) {
+                [class*="clickout-native_table_box"]:has(.clickout-config[data-lang="en"])
+                :is(
+                    .p1_line1,
+                    .p2_line1,
+                    .p3_line1
+                ):not([style="all: revert"]) {
+                    font-size: clamp(1rem, 1.4vw, 1.5rem);
+                }
+            }
+
+    }
+
+
+    @media screen and (max-width: 581px) {
+
+        .p1_line1:not([style="all: revert"]) {
+            font-size: clamp(1.2rem, 2vw, 2rem);
+        }
+
+        .p2_line1:not([style="all: revert"]){
+            font-size: clamp(0.9rem, 2vw, 2rem);
+        } 
+        
+        
+        .p3_line1:not([style="all: revert"]) {
+            font-size: clamp(1.1rem, 2vw, 2rem);
+        }
+
+    }
+
+
+    @media screen and (max-width: 539px) {
+
+        .p1_line1:not([style="all: revert"]) {
+            font-size: clamp(1.1rem, 2vw, 2rem);
+        }
+
+        .p2_line1:not([style="all: revert"]){
+            font-size: clamp(0.8rem, 2vw, 2rem);
+        }
+
+        .p3_line1:not([style="all: revert"]) {
+            font-size: clamp(1rem, 2vw, 2rem);
+        }
+
+    }
+
+    @media (max-width: 460px) {
+        .p1_line1:not([style="all: revert"]) {
+            font-size: clamp(1.1rem, 2vw, 2rem);
+        }
+    }
+
+
+    @media (max-width: 450px) {
+
+        .p2_line1:not([style="all: revert"]){
+            font-size: clamp(0.8rem, 2vw, 2rem);
+        } 
+        
+        .p3_line1:not([style="all: revert"]) {
+            font-size: clamp(1rem, 2vw, 2rem);
+        }
+
+                    /* English */
+
+            @supports selector(:has(*)) {
+                [class*="clickout-native_table_box"]:has(.clickout-config[data-lang="en"])
+                :is(
+                    .p1_line1,
+                    .p2_line1,
+                    .p3_line1
+                ):not([style="all: revert"]) {
+                    font-size: clamp(0.8rem, 1vw, 2rem);
+                }
+            }
+
+
+    }
+
+
+
+
+
+        @media (max-width: 400px) {
+            .p1_line1:not([style="all: revert"]) {
+                font-size: clamp(0.8rem, 2vw, 2rem);
+            }
+
+            .p2_line1:not([style="all: revert"]){
+                font-size: clamp(0.9rem, 2vw, 2rem);
+            } 
+            
+            .p3_line1:not([style="all: revert"]) {
+                font-size: clamp(0.9rem, 2vw, 2rem);
+            }
+
+            @supports selector(:has(*)) {
+                [class*="clickout-native_table_box"]:has(.clickout-config[data-lang="en"])
+                :is(
+                    .p1_line1,
+                    .p2_line1,
+                    .p3_line1
+                ):not([style="all: revert"]) {
+                    font-size: clamp(0.7rem, 1vw, 2rem);
+                }
+            }
+
+
+        }
+
+
+
+            /* Button */
+            .banner-button:not([style="all: revert"]) {
+                font-size: clamp(0.8rem, 1.2vw, 1.2rem);
+            }
+
+
+            @media screen and (max-width: 581px) {
+
+                .banner-button:not([style="all: revert"]) {
+                    font-size: clamp(0.8rem, 1.2vw, 1rem);
+                }
+            }
+
+
+            @media screen and (max-width: 539px) {
+
+                .banner-button:not([style="all: revert"]) {
+                    font-size: clamp(0.8rem, 1.2vw, 1rem);
+                }
+            }
+
+            @media (max-width: 460px) {
+                .banner-button:not([style="all: revert"]) {
+                    font-size: clamp(0.8rem, 1.2vw, 1rem);
+                }
+
+                /* English */
+                @supports selector(:has(*)) {
+                    [class*="clickout-native_table_box"]:has(.clickout-config[data-lang="en"]) .banner-button:not([style="all: revert"]) {
+                        font-size: clamp(0.6rem, 0.9vw, 1rem);
+                    }
+                }
+
+            }
+
+
+            @media (max-width: 400px) {
+
+                .banner-button:not([style="all: revert"]) {
+                    font-size: clamp(0.7rem, 1.2vw, 1rem);
+                }
+
+            }
+
+
+
+    /* All non Text Media Queries */
+
+            @media (max-width: 1150px) {
+
+                .content-wrapper:not([style="all: revert"]) {
+                    padding: 0 5px;
+                }
+
+            }
+
+
+            @media (max-width: 997px) {
+
+
+                .text-content-wrapper:not([style="all: revert"]) {
+                    width: auto; /* Change from 100% */
+                    flex: 1; /* Allows them to share space equally without overlapping */
+                    position: relative; /* Ensure they provide a coordinate system for children */
+                    height: 100%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                }
+
+
+                .text-content:not([style="all: revert"]) {
+                    margin: 0px 20px;
+                }
+
+
+            }
+
+
+            @media (max-width: 949px) {
+
+                .banner-button:not([style="all: revert"]) {
+                    padding: 8px;
+                    border-radius: 5px;
+                    width: min-content;
+                }
+
+                .logo_desk:not([style="all: revert"]) {
+                    height: 35px;
+                }
+
+            }
+
+
+
+            @media (max-width: 768px) {
+
+                .logo_desk:not([style="all: revert"]) {
+                    height: 30px;
+                }
+
+                .bkg:not([style="all: revert"]) {
+                    mask-image: none;
+                    -webkit-mask-image: none;
+                    max-width: 100%;
+                    background-position: center;
+                }
+
+                .left-img-pack:not([style="all: revert"]) {
+                    max-width: 90px;
+                }
+
+                .img1:not([style="all: revert"]) {
+                    display: none;
+                }
+
+                .left-img-pack:not([style="all: revert"]) {
+                    display: none;
+                }
+
+            }
+
+
+            @media (max-width: 660px) {
+
+                .bkg:not([style="all: revert"]) {
+                  display: none;
+                }
+
+                .bkg2:not([style="all: revert"]) {
+                    display: flex;
+                    background: url(https://cdn.filec.xyz/2026_banner_assets/bitcoin_hyper/august/blue-clean-sun.svg);
+                    position: absolute;
+                    background-size: cover;
+                    background-position: center;
+                    width: 100%;
+                    height: 100%;
+                    z-index: -3;
+                }
+
+                .bkg-sun:not([style="all: revert"]) {
+                    display: none;
+                }
+
+
+                .banner-button:not([style="all: revert"]) {
+                    padding: 8px;
+                    border-radius: 5px;
+                    width: min-content;
+                }
+
+                .logo_desk:not([style="all: revert"]) {
+                    display: none;
+                }
+
+                .logo_mob:not([style="all: revert"]) {
+                    display: block;
+                    height: 60px;
+                    padding: 5px;
+                    z-index: 1;
+                }
+
+            }
+
+
+
+
+            @media (max-width: 472px) {
+
+                .text-content-wrapper:not([style="all: revert"]) {
+                    align-items: center;
+                    justify-content: center;
+                    width: 100%;
+                    height: 100%;
+                    text-align: center;
+                    gap: 10px;
+                }
+
+
+            }
+
+            @media (max-width: 440px) {
+
+                .text-content:not([style="all: revert"]) {
+                    display: flex;
+                    justify-content: center;
+                }
+
+                .text-content-wrapper:not([style="all: revert"]) {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                }
+
+                .banner-button:not([style="all: revert"]) {
+                    margin-right: 0;
+                    padding: 7px;
+                }
+
+            }
+
+            @media (max-width: 412px) {
+
+                .text-content-wrapper:not([style="all: revert"]) {
+                    padding: 0 10px;
+                }
+
+                .content-wrapper:not([style="all: revert"]) {
+                    padding: 0 3px;
+                }
+
+            }
+
+
+          @media (max-width: 350px) {
+
+            .img2:not([style="all: revert"]) {
+                width: auto;
+                height: 100px;
+                margin-top: 10px;
+            }
+
+        }
+
+
+
+
+
+    </style>
+
+
+<div class="banner" style="opacity:0;">
+
+<div class="bkg"></div>
+<div class="bkg2"></div>
+
+
+    <div class="left-img-pack">
+        <img alt="btc hyper surfing" class="img1" src="assets/img1.svg"/>
+    </div>
+
+<div class="content-wrapper">
+
+<img alt="btc hyper logo desktop" class="logo_desk" src="assets/logo_desk.svg"/>
+<img alt="btc hyper logo mobile" class="logo_mob" src="assets/logo_mob.png"/>
+
+<div class="text-content-wrapper">
+
+<div class="text-content">
+
+    <div class="bkg-sun"></div>
+
+
+        <div class="text-line p1_line1">
+            <span data-translate="p1Text1">Bitcoin’s FIRST L2 for Fast, Low-Cost Transactions!</span>
+        </div>
+
+        <div class="text-line p2_line1">
+            <span data-translate="p2Text1"> Bitcoin Hyper (Hyper):</span>
+        </div>
+
+        <div class="text-line p3_line1">
+            <span data-translate="p3Text1"> 33m+ raised so far</span>
+        </div>
+
+
+</div>
+</div>
+
+    <a class="banner-button" data-translate="ctaText" href="*" rel="noopener sponsored" style="text-decoration: none;" target="_blank">
+        Play Now
+    </a>
+
+</div>
+
+    <img alt="btc hyper cheers" class="img2" src="assets/img2.svg"/>
+
+<div class="sticky-close">
+<span class="close-link" data-container-action="close"></span>
+</div>
+
+</div>
+
+<div class="clickout-container-translations"><!--
+
+P1Text1.en = <span data-translate="p1Text1">Bitcoin Hyper ($HYPER):  </span> 
+P2Text1.en = <span data-translate="p2Text1">Bitcoin’s FIRST L2 for Fast, Low-Cost Transactions!</span> 
+P3Text1.en = <span data-translate="p3Text1">33m+ raised so far</span> 
+ctaText.en= Play Now 
+
+P1Text1.tr = <span data-translate="p1Text1">Bitcoin Hyper ($HYPER):</span> 
+P2Text1.tr = <span data-translate="p2Text1">Hızlı ve Düşük Maliyetli İşlemler için Bitcoin'in İLK Katman 2'si! </span> 
+P3Text1.tr = <span data-translate="p3Text1">Şimdiye kadar 33 milyon+ toplandı</span> 
+ctaText.tr = Hemen Oyna 
+
+P1Text1.de = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.de = <span data-translate="p2Text1">Bitcoin's ERSTE L2 für schnelle, kostengünstige Transaktionen! </span> 
+P3Text1.de = <span data-translate="p3Text1">Bisher mehr als 33 Millionen erhoben </span> 
+ctaText.de = Jetzt spielen 
+
+P1Text1.es = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.es = <span data-translate="p2Text1">¡La PRIMERA Capa 2 de Bitcoin para transacciones rápidas y de bajo coste! </span> 
+P3Text1.es = <span data-translate="p3Text1">Más de 33 millones recaudados hasta ahora</span> 
+ctaText.es = Juega Ahora 
+
+P1Text1.fr = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.fr = <span data-translate="p2Text1">le PREMIER Layer 2 de Bitcoin pour des transactions rapides et à faible coût !</span> 
+P3Text1.fr = <span data-translate="p3Text1">Plus de 33 millions de dollars levés à ce jour</span> 
+ctaText.fr = Jouez maintenant 
+
+P1Text1.nl = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.nl =  <span data-translate="p2Text1">Bitcoin's EERSTE L2 voor Snelle, Goedkope Transacties!</span> 
+P3Text1.nl = <span data-translate="p3Text1">Meer dan 33 miljoen opgehaald</span> 
+ctaText.nl = Speel Nu 
+
+P1Text1.hu = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.hu = <span data-translate="p2Text1">A Bitcoin ELSŐ Layer 2-je a gyors, alacsony költségű tranzakciókhoz!</span> 
+P3Text1.hu = <span data-translate="p3Text1">Már több mint 33 millió gyűlt össze </span> 
+ctaText.hu = Játssz most 
+
+P1Text1.pt = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.pt = <span data-translate="p2Text1">A PRIMEIRA L2 de Bitcoin para transações rápidas e de baixo custo!</span> 
+P3Text1.pt = <span data-translate="p3Text1">Mais de 33 milhões arrecadados até agora</span> 
+ctaText.pt = Jogar agora 
+
+P1Text1.sk = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.sk = <span data-translate="p2Text1">Prvá L2 na Bitcoine pre rýchle a lacné transakcie!</span> 
+P3Text1.sk = <span data-translate="p3Text1">Vyzbieraných doposiaľ viac ako 33 milióna</span> 
+ctaText.sk = Hraj teraz 
+
+P1Text1.sl = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.sl = <span data-translate="p2Text1">Prvi Bitcoin Layer 2 za hitre in poceni transakcije!</span> 
+P3Text1.sl = <span data-translate="p3Text1">Zbranih že 33 milijonov</span> 
+ctaText.sl = Igraj zdaj 
+
+P1Text1.cs = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.cs = <span data-translate="p2Text1">PIERWSZA WARSTWa L2 Bitcoina dla szybkich i tanich transakcji!</span> 
+P3Text1.cs = <span data-translate="p3Text1">Zebrano ponad 33 miliona</span> 
+ctaText.cs = Hraj nyní 
+
+P1Text1.pl = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.pl = <span data-translate="p2Text1">První L2 na Bitcoinu pro rychlé a levné transakce!</span> 
+P3Text1.pl = <span data-translate="p3Text1">Zatím vybráno 33 milionu dolarů</span> 
+ctaText.pl = Zagraj teraz 
+
+P1Text1.it = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.it =  <span data-translate="p2Text1">La PRIMA L2 di Bitcoin per Transazioni Veloci e a Basso Costo!</span> 
+P3Text1.it = <span data-translate="p3Text1">Raccolti oltre 33 milioni sinora</span> 
+ctaText.it = Gioca Ora 
+
+P1Text1.ko = <span data-translate="p1Text1"> 비트코인 하이퍼 ($HYPER): </span> 
+P2Text1.ko =  <span data-translate="p2Text1">가장 빠른 거래 속도와 최저 수수료가 실현되는 사상 최초 비트코인 레이어 2!</span> 
+P3Text1.ko = <span data-translate="p3Text1">사전판매 모금액 $32.9M돌파!</span> 
+ctaText.ko = 지금 플레이 
+
+P1Text1.ja = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.ja = <span data-translate="p2Text1">ビットコイン初の高速かつ低手数料のレイヤー2ソリューション！</span> 
+P3Text1.ja = <span data-translate="p3Text1">329万ドル以上を調達</span> 
+ctaText.ja = 今すぐプレイ 
+P1Text1.id = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.id =  <span data-translate="p2Text1">L2 PERTAMA Bitcoin untuk Transaksi Cepat dan Biaya Rendah!</span> 
+P3Text1.id =  <span data-translate="p3Text1">33 juta+ telah terkumpul sejauh ini</span> 
+ctaText.id = Main Sekarang 
+
+P1Text1.zh = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.zh = <span data-translate="p2Text1">比特币首个支援高速低费交易的 Layer 2 区块链！</span> 
+P3Text1.zh = <span data-translate="p3Text1">目前已筹集超过329万美元</span> 
+ctaText.zh = 立即游戏 
+
+P1Text1.ru = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.ru = <span data-translate="p2Text1">первая L2-сеть на Биткоине для быстрых и дешевых BTC-транзакций!</span> 
+P3Text1.ru = <span data-translate="p3Text1">Собрано более $33 млн</span> 
+ctaText.ru = Играть сейчас 
+
+P1Text1.uk = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.uk = <span data-translate="p2Text1">ПЕРШИЙ L2 для Bitcoin для швидких і недорогих транзакцій! </span> 
+P3Text1.uk = <<span data-translate="p3Text1">33 млн+ зібрано на сьогодні</span> 
+ctaText.uk = Грати зараз 
+
+P1Text1.ar = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.ar = <span data-translate="p2Text1">أول طبقة ثانية لبيتكوين لمعاملات سريعة ومنخفضة التكلفة</span> 
+P3Text1.ar = <span data-translate="p1Text1">تم جمع أكثر من 33 مليون دولار حتى الآن</span> 
+ctaText.ar = العب الآن 
+
+P1Text1.vi = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.vi = <span data-translate="p2Text1">Giải pháp Layer 2 đầu tiên của Bitcoin, giao dịch nhanh hơn, phí thấp hơn!</span> 
+P3Text1.vi = <span data-translate="p3Text1">Đã huy động hơn 33 triệu đô la</span> 
+ctaText.vi = Chơi ngay 
+
+P1Text1.bg = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.bg = <span data-translate="p2Text1">Първият L2 на Биткойн за бързи и евтини транзакции! </span> 
+P3Text1.bg = <span data-translate="p3Text1">Над 32.9 милиона събрани досега</span> 
+ctaText.bg = Play Now 
+
+P1Text1.el = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.el = <span data-translate="p2Text1">Το ΠΡΩΤΟ L2 του Bitcoin για γρήγορες, χαμηλού κόστους συναλλαγές!</span> 
+P3Text1.el = <span data-translate="p3Text1">Μέχρι στιγμής έχουν συγκεντρωθεί 33 εκατομμύρια</span> 
+ctaText.el = Παίξε τώρα 
+
+P1Text1.ro = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.ro = <span data-translate="p2Text1">PRIMUL L2 Bitcoin pentru tranzacții rapide și ieftine!</span> 
+P3Text1.ro = <span data-translate="p3Text1">33 milion+ strâns până acum</span> 
+ctaText.ro = Joacă acum 
+
+P1Text1.th = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.th = <span data-translate="p2Text1">Bitcoin L2 เชนแรกสำหรับการทำธุรกรรมที่รวดเร็วและราคาถูก!</span> 
+P3Text1.th = <span data-translate="p3Text1">ระดมทุนได้มากกว่า 33</span> ล้านดอลลาร์แล้ว</span> 
+ctaText.th = Play Now 
+
+P1Text1.nb = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.nb = <span data-translate="p2Text1">Bitcoins FØRSTE L2 for raske, rimelige transaksjoner!</span> 
+P3Text1.nb = <span data-translate="p3Text1"> 33 mill.+  innsamlet så langt</span> 
+ctaText.nb = Spill nå 
+
+P1Text1.sv = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.sv = <span data-translate="p2Text1">Bitcoins FÖRSTA L2 för snabba och billiga transaktioner!</span> 
+P3Text1.sv =  <span data-translate="p3Text1">33 milj.+  insamlat hittills</span> 
+ctaText.sv = Spela nu 
+
+P1Text1.da = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.da = <span data-translate="p2Text1">Bitcoins FØRSTE L2 til hurtige og billige transaktioner!</span> 
+P3Text1.da =  <span data-translate="p3Text1">33 mio.+indsamlet indtil videre</span> 
+ctaText.da = Spil nu 
+
+P1Text1.fi = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.fi = <span data-translate="p2Text1">Bitcoinin ENSIMMÄINEN L2 nopeisiin matalakuluisiin siirtoihin!</span> 
+P3Text1.fi = <span data-translate="p3Text1">33 milj.+ kerätty tähän mennessä</span> 
+ctaText.fi = Pelaa nyt 
+
+P1Text1.lt = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.lt = <span data-translate="p2Text1">PIRMASIS „Bitcoin“ L2, skirtas greitoms ir nebrangioms operacijoms!</span> 
+P3Text1.lt =  <span data-translate="p3Text1">33 mln.+ surinkta iki šiol</span> 
+ctaText.lt = Žaisk dabar 
+
+P1Text1.et = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.et = <span data-translate="p2Text1">Bitcoini ESIMENE L2 kiirete ja soodsate tehingute jaoks!</span> 
+P3Text1.et =  <span data-translate="p3Text1">33 mln+ kogutud seni</span> 
+ctaText.et = Mängi kohe 
+
+P1Text1.fa = <span data-translate="p1Text1"> Bitcoin Hyper ($HYPER): </span> 
+P2Text1.fa = <span data-translate="p2Text1"> اولین لایه‌۲ بیت‌کوین برای تراکنش‌های سریع و کم‌هزینه!</span> 
+P3Text1.fa = <span data-translate="p3Text1">+۳۳ میلیون تا الان جمع شده</span> 
+ctaText.fa = همین حالا بازی کنید
+-->
+</div>
+<div class="clickout-container-config" data-position="bottom" data-type="banner"></div>
+</div>
